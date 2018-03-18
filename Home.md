@@ -1,2 +1,5 @@
-# Welcome to the **wifL** wiki!
-wifL is a **w**eb **i**nterface **f**or **L**GSM
+# Welcome to the wifL wiki!
+**w**eb  
+**i**nterface  
+**f**or  
+**L**GSM
