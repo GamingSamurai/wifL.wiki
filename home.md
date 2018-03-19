@@ -10,9 +10,9 @@ details
 
 ## Installing  
 stub  
-deatails  
+details  
 
 ## Using  
 stub  
-deatils    
+details    
 
