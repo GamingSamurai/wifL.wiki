@@ -2,7 +2,7 @@
 
 ## Scope  
 stub  
-[details](https://https://github.com/GamingSamurai/wifL/scope)  
+[details](https://https://github.com/GamingSamurai/wifL/wiki/scope)  
 
 ## Status  
 stub  
