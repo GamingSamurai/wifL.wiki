@@ -21,8 +21,8 @@ _note: we are deploying to linux for staging and (when we are ready to release a
 * [JDK8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) aka **Java SE Development Kit 8u161** _required to use the Netbeans IDE_
 * [Git](https://git-scm.com/downloads) **OR** [Github Desktop](https://desktop.github.com/) _**note: we use git bash almost exclusively_
 * [WAMP](http://www.wampserver.com/en/)
-* [Netbeans](https://netbeans.org/downloads/)
 * [Composer](https://getcomposer.org/download/)
+* [Netbeans](https://netbeans.org/downloads/)
 
 ### environment setup
 most setup is pretty straightforward but there can be a few stumbling blocks. devs, both new and veteran, should update the wiki to reflect troubleshooting and issues involved in all aspects of development.  
@@ -41,14 +41,10 @@ if you are sure you have installed Java
 and you don't get this information    
 or you get an error  
 then you need to set your environment variables like [this](https://www.java.com/en/download/help/path.xml).  
+if you are having other problems with Java you can start troubleshooting [here](https://docs.oracle.com/javase/7/docs/webnotes/install/windows/jdk-installation-windows.html#troubleshooting). Also, Google.
 
-**install WAMP**  
-installing WAMP is pretty straightforward, but you may run into an issue when you run WAMP. if the WAMP icon in the system tray is orange and reporting 2 of 3 services started, then you likely need to either stop IIS or rebind the default web port for WAMP. you probably don't want to remove IIS entirely as you might be currently using it or have need for it in the future. i personally prefer to temporarily stop IIS by opening ps or cmd prompt as admin and typing  
-`iisreset /stop`  
-to stop it or  
-`iisreset /start`  
-to start it back up again. be aware that after any shutdown or reboot, iis will start again automatically with Windows and you will have to run the command again to stop it before you can use WAMP.  
-for other issues, you can start troubleshooting [here](http://forum.wampserver.com/read.php?2,134915).  
+**install Git**  
+using the link provided, choose a flavor of Git or find your own favorite brand. download and install. configure as desired. if you want to become more familiar with git before diving in, you can find documentation and tutorials [here](https://git-scm.com/doc). Also, Google.
 
 **clone the code**  
 time to clone the code repo. using whichever flavor of git you like, clone the repo from Github into your preferred project directory. open a git prompt and type  
@@ -70,6 +66,19 @@ you should now be on your own local dev branch. to check your branch at any time
 `git status`  
 and you will be provided with your current branch as well as plenty of other info. if you would like to become more familiar with git you can find documentation and tutorials [here](https://git-scm.com/doc). Also, Google.  
 
+**install and configure WAMP**  
+installing WAMP is pretty straightforward, but you may run into an issue when you run WAMP. if the WAMP icon in the system tray is orange and reporting 2 of 3 services started, then you likely need to either stop IIS or rebind the default web port for WAMP. you probably don't want to remove IIS entirely as you might be currently using it or have need for it in the future. i personally prefer to temporarily stop IIS by opening ps or cmd prompt as admin and typing  
+`iisreset /stop`  
+to stop it or  
+`iisreset /start`  
+to start it back up again. be aware that after any shutdown or reboot, iis will start again automatically with Windows and you will have to run the command again to stop it before you can use WAMP.  
+for other issues, you can start troubleshooting [here](http://forum.wampserver.com/read.php?2,134915).  
+provided that the WAMP icon in your system tray is green, it is time to make a quick config setting. open a browser and go to [localhost](http://localhost/). you should get a page full of links that take you to various config options. what you want is in the bottom left corner, "Add a Virtual Host". in the first field, type in whatever virtual url you want to use (ex: dev.localhost OR dev.wifL.local) and in the second field type in the REAL and ABSOLUTE PATH to your project (ex: C:\Projects\wifL\serveme or Z:\MyProjects\Git\Repos\wifL\serveme) making sure that you use "\wifL\serveme" as the end of the path as this is the true web directory for the project.  
+
+**install composer**  
+you should be able to use the link up there to download and install composer. that should be everything for this step. seriously, that is all.
+
 **install and configure Netbeans**  
 using the link in the base requirements section above, you can download and run the Netbeans installer. You can follow the prompts and should be able to use mostly default settings. once it is up and running, make sure you have the PHP plugin by going to Tools >> Plugins and selecting the "Installed" tab and looking for "PHP" in the list on the left. If it is not listed, then go to the "Available" tab and search for "PHP". Select the option that is just "PHP" and then click the Install button under the list.  
-now go to the File menu and choose "New Project". in the window that comes up, choose PHP from the list on the left and on the right choose "PHP Application with Existing Sources" then click the Next button at the bottom. In the next window, click the Browse button next to the Sources Folder input field and navigate to your wifL repo. enter a project name, choose "PHP 5.6" for PHP Version and then click the Finish button at the bottom.  
+now go to the File menu and choose "New Project". in the window that comes up, choose PHP from the list on the left and on the right choose "PHP Application with Existing Sources" then click the Next button at the bottom. In the next window, click the Browse button next to the Sources Folder input field and navigate to your wifL repo. enter a project name, choose "PHP 5.6" for PHP Version and then click the Next button at the bottom. in this final window, choose "Local Web Site" for Run As and for Project URL, enter the URL you choose for your Virtual Host when you configured WAMP.  
+You should see your project appear in the Projects pane on the left side of the Netbeans window.
