@@ -1,5 +1,6 @@
 # welcome devs!
-**ATTENTION!!** _Github wiki will not allow new tab or new window links, so **use Ctrl + Click to open links in a new tab!**_  
+**ATTENTION!!**  
+_Github wiki will not allow new tab or new window links, so **use Ctrl + Click to open links in a new tab!**_  
 now then, let's not waste time with banter. on with the show...
 ## the (recommended) dev environment
 currently we are using windows for development. setup for development on linux soon. mac may be relatively the same as linux?  
