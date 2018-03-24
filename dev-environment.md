@@ -1,0 +1,4 @@
+# overview
+the recommended dev environment will be explained here, as thoroughly as possible, in order to facilitate the most broad possible range of experience levels. it is the intention of this document to try and assist even the newest developer in preparing to work with our team on the wifL project. while some requirements are strict, others are recommendations and an individual developer may choose to substitute with something appropriate. when doing so it is encouraged that, within reason, you document your alternative choices in order to assist other developers who may make similar choices.  
+(ex: if you use Eclipse as an alternative to Netbeans, please do document your setup and usage of Eclipse as an alternative.)  
+(ex: if documentation describes a process of using port 81 as an alternative to port 80, but you use port 82 instead of 81 then there is no need to document this as it would essentially be redundant)  
