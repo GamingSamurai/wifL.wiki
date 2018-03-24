@@ -9,6 +9,7 @@ cmd - Command Prompt for Windows
 app - Application  
 dev - Development or Developer  
 prod - Production  
+repo - Repository or Code Repository
 ## the (recommended) dev environment
 currently we are using windows for development. setup for development on linux soon. mac may be relatively the same as linux?  
 _note: we are deploying to linux for staging and (when we are ready to release a public test build) linux for production._  
@@ -40,9 +41,13 @@ the version is lower than 1.8,
 or you get an error  
 then you need to set your environment variables like [this](https://www.java.com/en/download/help/path.xml).  
 
-**installing WAMP**  
+**install WAMP**  
 installing WAMP is pretty straightforward, but you may run into an issue when you run WAMP. if the WAMP icon in the system tray is orange and reporting 2 of 3 services started, then you likely need to either stop IIS or rebind the default web port for WAMP. you probably don't want to remove IIS entirely as you might be currently using it or have need for it in the future. i personally prefer to temporarily stop IIS by opening ps or cmd prompt as admin and typing  
 `iisreset /stop` 
 to stop it or  
 `iisreset /start`  
-to start it back up again. be aware that if you reboot, iis will start again automatically. if you want to create a 
+to start it back up again. be aware that after any shutdown or reboot, iis will start again automatically with Windows and you will have to run the command again to stop it before you can use WAMP.  
+
+**clone the code**  
+time to clone the code repo. using whichever flavor of git you like, clone the repo from Github into your preferred project directory. where [user] is your username
+`git clone [user]@github.com:GamingSamurai/wifL.git`  
