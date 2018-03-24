@@ -5,7 +5,7 @@ _so **use Ctrl + Click if you want to open links in a new tab!**_
 
 **BEFORE YOU BEGIN**  
 never forget  
-**_DON"T PANIC_**  
+**_DON'T PANIC_**  
 also,  
 never push to origin/master.  
 _REPEAT_ **NEVER PUSH TO ORIGIN MASTER**  
