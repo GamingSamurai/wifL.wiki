@@ -6,12 +6,12 @@ _so **use Ctrl + Click to open links in a new tab!**_
 now then, let's not waste time with banter. on with the show...  
 
 **common terms and abbreviations**  
-ps - Powershell for Windows  
-cmd - Command Prompt for Windows  
-app - Application  
-dev - Development or Developer  
-prod - Production  
-repo - Repository or Code Repository
+**ps** - Powershell for Windows  
+**cmd** - Command Prompt for Windows  
+**app** - Application  
+**dev** - Development or Developer  
+**prod** - Production  
+**repo** - Repository or Code Repository  
 ## the (recommended) dev environment
 currently we are using windows for development. setup for development on linux soon. mac may be relatively the same as linux?  
 _note: we are deploying to linux for staging and (when we are ready to release a public test build) linux for production._  
@@ -27,19 +27,18 @@ _note: we are deploying to linux for staging and (when we are ready to release a
 ### environment setup
 most setup is pretty straightforward but there can be a few stumbling blocks. devs, both new and veteran, should update the wiki to reflect troubleshooting and issues involved in all aspects of development.  
 
-**installing java**  
-if have not installed java yet, make sure you get the correct version of the java se dev kit (x86 for Windows 32bit and x64 for Windows 64bit.) if you are unsure of your Windows version, try [this](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64). use the link provided in base requirements to go to the java download page.  
-if you want check to see if you have java already installed and if it is the current version. open a cmd or ps window and type  
+**install and verify Java**  
+if have not installed Java, make sure you get the correct version of the Java SE Dev Kit (x86 for Windows 32bit and x64 for Windows 64bit.) if you are unsure of your Windows version, try [this](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64). use the link provided in the base requirements section at the top of this page to go to the Java downloads.  
+if you want check to see if you have Java already installed and if it is the current version, open a cmd or ps window and type  
 `java -version`  
-and if java is installed you should get something like this in return  
+and if Java is installed you should get something like this in return  
 ```
 java version "1.8.0_161"  
 Java(TM) SE Runtime Environment (build 1.8.0_161-b12)  
 Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
 ```  
-if you are sure you have installed java  
-and you don't get this information,  
-the version is lower than 1.8,  
+if you are sure you have installed Java  
+and you don't get this information    
 or you get an error  
 then you need to set your environment variables like [this](https://www.java.com/en/download/help/path.xml).  
 
@@ -69,3 +68,5 @@ now lets move to the dev branch for local development.
 you should now be on your own local dev branch. to check your branch at any time, just type  
 `git status`  
 and you will be provided with your current branch as well as plenty of other info. if you would like to become more familiar with git you can find documentation and tutorials [here](https://git-scm.com/doc). Also, Google.  
+
+**install and configure netbeans**
