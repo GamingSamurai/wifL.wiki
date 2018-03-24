@@ -21,7 +21,7 @@ _note: we are deploying to linux for staging and (when we are ready to release a
 * Windows 7, 8 or 10
 * [JDK8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) aka **Java SE Development Kit 8u161** _required to use the Netbeans IDE_
 * [Git](https://git-scm.com/downloads) **OR** [Github Desktop](https://desktop.github.com/) _**note: we use git bash almost exclusively_
-* [WAMP](http://www.wampserver.com/en/)
+* [WAMP](https://sourceforge.net/projects/wampserver/files/WampServer%203/WampServer%203.0.0/wampserver3.0.6_x64_apache2.4.23_mysql5.7.14_php5.6.25-7.0.10.exe/download)
 * [Composer](https://getcomposer.org/download/)
 * [Netbeans](https://netbeans.org/downloads/)
 
@@ -76,8 +76,8 @@ if it does not look like the code shown above, simply copy and paste the lines i
 if you would like to become more familiar with git you can find documentation and tutorials [here](https://git-scm.com/doc). Also, Google.  
 
 **install and configure WAMP**  
-be sure to download and install WAMP with PHP 5.6  
-installing WAMP is pretty straightforward, but you may run into an issue when you first run WAMP. if the WAMP icon in the system tray is orange and reporting 2 of 3 services started, then you likely need to either stop IIS or rebind the default web port for WAMP. you probably don't want to remove IIS entirely as you might be currently using it or have need for it in the future. i personally prefer to temporarily stop IIS by opening ps or cmd prompt as admin and typing  
+although it should be the correct version by default, be sure to download and install WAMP with PHP 5.6, as per the link above  
+moving on, installing WAMP is pretty straightforward, but you may run into an issue when you first run WAMP. if the WAMP icon in the system tray is orange and reporting 2 of 3 services started, then you likely need to either stop IIS or rebind the default web port for WAMP. you probably don't want to remove IIS entirely as you might be currently using it or have need for it in the future. i personally prefer to temporarily stop IIS by opening ps or cmd prompt as admin and typing  
 `iisreset /stop`  
 to stop it or  
 `iisreset /start`  
