@@ -48,6 +48,7 @@ installing WAMP is pretty straightforward, but you may run into an issue when yo
 to stop it or  
 `iisreset /start`  
 to start it back up again. be aware that after any shutdown or reboot, iis will start again automatically with Windows and you will have to run the command again to stop it before you can use WAMP.  
+for other issues, you can start troubleshooting [here](http://forum.wampserver.com/read.php?2,134915).  
 
 **clone the code**  
 time to clone the code repo. using whichever flavor of git you like, clone the repo from Github into your preferred project directory. open a git prompt and type  
@@ -70,3 +71,5 @@ you should now be on your own local dev branch. to check your branch at any time
 and you will be provided with your current branch as well as plenty of other info. if you would like to become more familiar with git you can find documentation and tutorials [here](https://git-scm.com/doc). Also, Google.  
 
 **install and configure netbeans**
+using the link in the base requirements section above, you can download and run the Netbeans installer. You can follow the prompts and should be able to use mostly default settings. once it is up and running, make sure you have the PHP plugin by going to Tools >> Plugins and selecting the "Installed" tab and looking for "PHP" in the list on the left. If it is not listed, then go to the "Available" tab and search for "PHP". Select the option that is just "PHP" and then click the Install button under the list.  
+now go to the File menu and choose "New Project". in the window that comes up, choose PHP from the list on the left and on the right choose "PHP Application with Existing Sources" then click the Next button at the bottom. In the next window, click the Browse button next to the Sources Folder input field and navigate to your wifL repo. enter a project name, choose "PHP 5.6" for PHP Version and then click the Finish button at the bottom.  
