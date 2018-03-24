@@ -17,10 +17,10 @@ _note: we are deploying to linux for staging and (when we are ready to release a
 **Base requirements:**
 * Windows 7, 8 or 10
 * [JDK8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) aka **Java SE Development Kit 8u161** _required to use the Netbeans IDE_
+* [Git](https://git-scm.com/downloads) **OR** [Github Desktop](https://desktop.github.com/) _**note: we use git bash almost exclusively_
 * [WAMP](http://www.wampserver.com/en/)
 * [Netbeans](https://netbeans.org/downloads/)
 * [Composer](https://getcomposer.org/download/)
-* [Git](https://git-scm.com/downloads) **OR** [Github Desktop](https://desktop.github.com/) _**note: we use git bash almost exclusively_
 
 ### environment setup
 most setup is pretty straightforward but there can be a few stumbling blocks. devs, both new and veteran, should update the wiki to reflect troubleshooting and issues involved in all aspects of development.  
@@ -49,6 +49,21 @@ to stop it or
 to start it back up again. be aware that after any shutdown or reboot, iis will start again automatically with Windows and you will have to run the command again to stop it before you can use WAMP.  
 
 **clone the code**  
-time to clone the code repo. using whichever flavor of git you like, clone the repo from Github into your preferred project directory.  
-where [user] is your username  
-`git clone [user]@github.com:GamingSamurai/wifL.git`  
+time to clone the code repo. using whichever flavor of git you like, clone the repo from Github into your preferred project directory. open a git prompt and type  
+`git clone git@github.com:GamingSamurai/wifL.git`  
+now set up a dev and staging branch by typing  
+`git branch staging`  
+followed by  
+`git branch dev`  
+now to get the latest from the staging server. first we add a new repo where [repo_url] and [user_name] correspond to the appropriate information provided by the project lead.  
+```
+git remote add staging ssh://[user_name]@[repo_url]/path/to/repo
+git checkout staging
+git pull staging staging
+```  
+your lead and/or server admin may require that you provide a public key for ssh access to the staging server. if so, you can follow the instructions [here]() to create a public/private key pair and then provide the public key to the lead or server admin.  
+now lets move to the dev branch for local development.  
+`git checkout dev`  
+you should now be on your own local dev branch. to check your branch at any time, just type  
+`git status`  
+and you will be provided with your current branch as well as plenty of other info. if you would like to become more familiar with git you can find documentation and tutorials [here](https://git-scm.com/doc). Also, Google.  
