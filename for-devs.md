@@ -17,7 +17,7 @@ now then, let's not waste time with banter. on with the show...
 currently we are using windows for development. setup for development on linux soon. mac may be relatively the same as linux?  
 _note: we are deploying to linux for staging and (when we are ready to release a public test build) linux for production._  
 
-**Base requirements:**
+**base requirements:**
 * Windows 7, 8 or 10
 * [JDK8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) aka **Java SE Development Kit 8u161** _required to use the Netbeans IDE_
 * [Git](https://git-scm.com/downloads) **OR** [Github Desktop](https://desktop.github.com/) _**note: we use git bash almost exclusively_
