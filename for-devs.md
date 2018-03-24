@@ -76,6 +76,7 @@ if it does not look like the code shown above, simply copy and paste the lines i
 if you would like to become more familiar with git you can find documentation and tutorials [here](https://git-scm.com/doc). Also, Google.  
 
 **install and configure WAMP**  
+be sure to download and install WAMP with PHP 5.6  
 installing WAMP is pretty straightforward, but you may run into an issue when you first run WAMP. if the WAMP icon in the system tray is orange and reporting 2 of 3 services started, then you likely need to either stop IIS or rebind the default web port for WAMP. you probably don't want to remove IIS entirely as you might be currently using it or have need for it in the future. i personally prefer to temporarily stop IIS by opening ps or cmd prompt as admin and typing  
 `iisreset /stop`  
 to stop it or  
