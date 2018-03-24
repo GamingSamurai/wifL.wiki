@@ -15,4 +15,4 @@ _note: we are deploying to linux for staging and (when we are ready to release a
 ### environment setup
 most setup is pretty straightforward but there can be a few stumbling blocks. devs, both new and veteran, should update the wiki to reflect troubleshooting and issues involved in all aspects of development.
 **installing java**
-first and foremost, make sure you get the correct version of the java se dev kit (x86 for Windows 32bit and x64 for Windows 64bit.) if you are unsure of your Windows version, try <a href="https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64" target="_blank">this</a>. 
+first and foremost, make sure you get the correct version of the java se dev kit (x86 for Windows 32bit and x64 for Windows 64bit.) if you are unsure of your Windows version, try <a href="https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64" target="blank">this</a>. 
