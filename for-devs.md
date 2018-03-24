@@ -27,6 +27,10 @@ java version "1.8.0_161"
 Java(TM) SE Runtime Environment (build 1.8.0_161-b12)  
 Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
 ```  
-_if_: you are sure you have installed java _and_: you don't get this information; the version is lower than 1.8; or you get an error; _then_ you need to set your environment variables like [this](https://www.java.com/en/download/help/path.xml).  
+if you are sure you have installed java  
+and you don't get this information,  
+the version is lower than 1.8,  
+or you get an error  
+then you need to set your environment variables like [this](https://www.java.com/en/download/help/path.xml).  
 **installing WAMP**  
 
