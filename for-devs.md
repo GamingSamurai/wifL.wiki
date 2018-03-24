@@ -22,9 +22,11 @@ if have not installed java yet, make sure you get the correct version of the jav
 if you want check to see if you have java already installed and if it is the current version. open a cmd or ps window and type  
 `java -version`  
 and if java is installed you should get something like this in return  
-`java version "1.8.0_161"  
+```
+java version "1.8.0_161"  
 Java(TM) SE Runtime Environment (build 1.8.0_161-b12)  
-Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)`  
+Java HotSpot(TM) 64-Bit Server VM (build 25.161-b12, mixed mode)
+```  
 _if_: you are sure you have installed java _and_: you don't get this information; the version is lower than 1.8; or you get an error; _then_ you need to set your environment variables like [this](https://www.java.com/en/download/help/path.xml).  
 **installing WAMP**  
 
