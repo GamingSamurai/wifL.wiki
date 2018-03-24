@@ -14,7 +14,7 @@ now then, let's not waste time with banter. on with the show...
 **repo** - Repository or Code Repository  
 **config** - Configure or Configuration  
 ## the (recommended) dev environment
-currently we are using windows for development. setup for development on linux soon. mac may be relatively the same as linux?  
+currently we are using Windows for development. setup for development on Linux and Mac TBD.
 _note: we are deploying to linux for staging and (when we are ready to release a public test build) linux for production._  
 
 **base requirements:**
@@ -26,7 +26,7 @@ _note: we are deploying to linux for staging and (when we are ready to release a
 * [Netbeans](https://netbeans.org/downloads/)
 
 ### environment setup
-most setup is pretty straightforward but there can be a few stumbling blocks. devs, both new and veteran, should update the wiki to reflect troubleshooting and issues involved in all aspects of development.  
+most setup is pretty straightforward but there can be a few stumbling blocks. devs, both new and veteran, should update the wiki to clarify and update general processes, troubleshooting and issues involved in all aspects of development.  
 
 **install and verify Java**  
 if have not installed Java, make sure you get the correct version of the Java SE Dev Kit (x86 for Windows 32bit and x64 for Windows 64bit.) if you are unsure of your Windows version, try [this](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64). use the link provided in the base requirements section at the top of this page to go to the Java downloads.  
