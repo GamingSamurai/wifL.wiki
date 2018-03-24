@@ -2,8 +2,10 @@
 **ATTENTION!!**  
 _Github wiki will not allow new tab or new window links,_  
 _so **use Ctrl + Click to open links in a new tab!**_  
+
 now then, let's not waste time with banter. on with the show...  
-**common terms and abbreviations**
+
+**common terms and abbreviations**  
 ps - Powershell for Windows  
 cmd - Command Prompt for Windows  
 app - Application  
